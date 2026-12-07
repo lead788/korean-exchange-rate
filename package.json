@@ -1,0 +1,53 @@
+{
+  "name": "korean-exchange-rate",
+  "version": "1.0.0",
+  "description": "월평균·연평균·일별 환율을 조회하는 Node.js 라이브러리 | Look up daily, monthly-average and yearly-average exchange rates.",
+  "keywords": [
+    "korean",
+    "korea",
+    "exchange-rate",
+    "currency",
+    "fx-rate",
+    "환율",
+    "환율조회",
+    "일별환율",
+    "월평균환율",
+    "원달러환율",
+    "외환",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/exchange_rate?utm_source=npm&utm_medium=lib&utm_campaign=korean-exchange-rate",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-exchange-rate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-exchange-rate/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
