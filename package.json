@@ -1,6 +1,6 @@
 {
   "name": "korean-exchange-rate",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "월평균·연평균·일별 환율을 조회하는 Node.js 라이브러리 | Look up daily, monthly-average and yearly-average exchange rates. | getExchangeRate() | APICK REST API client",
   "keywords": [
     "korean",
